@@ -453,7 +453,7 @@
 int main()
 {
     int m,y,d;
-    printf("enter month and year: ");
+    printf("Please enter month and year: ");
     scanf("%d %d",&m,&y);
     switch(m)
     {
